@@ -26,6 +26,18 @@ scripts/
   04_predict.py         # Prediccion individual + Grad-CAM
 ```
 
+## Datos y Modelos (No incluidos en el repositorio)
+
+Las carpetas `data/`, `models/` y `results/` están excluidas del repositorio por su tamaño.
+
+### Obtener el Dataset
+1. Descargar de [Kaggle - Chest X-Ray Images](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)
+2. Extraer en `data/raw/chest_xray/`
+3. Ejecutar `01_eda.py` para reorganizar en la estructura 60/20/20
+
+### Modelos Entrenados
+Los modelos se generan automáticamente al ejecutar `02_train.py` y se guardan en `models/`.
+
 ## Instalacion
 ```bash
 pip install -r requirements.txt
